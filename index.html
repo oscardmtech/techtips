@@ -43,7 +43,7 @@
   .search input{width:100%;padding:15px 18px 15px 48px;border-radius:16px;border:var(--borde);box-shadow:var(--sombra);background:#fff;color:var(--ink);font:600 15px "Bricolage Grotesque",system-ui,sans-serif;outline:none}
   .search input:focus{background:#FBFFE9}
   .search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px}
-  .chips{display:flex;gap:8px;overflow-x:auto;padding:16px 4px 8px;scrollbar-width:none}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;padding:16px 4px 8px} /* flex-wrap: si no caben, bajan a otra línea */
   .chips::-webkit-scrollbar{display:none}
   .chip{flex:none;padding:7px 14px;border-radius:999px;border:var(--borde);background:#fff;color:var(--ink);font:800 13px "Bricolage Grotesque",system-ui,sans-serif;cursor:pointer;box-shadow:2px 2px 0 var(--ink);text-transform:uppercase;letter-spacing:.03em}
   .chip.on{background:var(--ink);color:var(--lime)}
